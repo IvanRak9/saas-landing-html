@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Flowbit — Project management that flows</title>
+  <meta name="description" content="Flowbit is a demo SaaS landing page: responsive HTML, CSS and vanilla JavaScript." />
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- ===== Header ===== -->
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a href="#" class="logo" aria-label="Flowbit home">
+        <img src="img/favicon.svg" alt="" width="32" height="32" />
+        <span>Flowbit</span>
+      </a>
+
+      <nav class="nav" id="nav" aria-label="Main navigation">
+        <ul class="nav__list">
+          <li><a class="nav__link" href="#features">Features</a></li>
+          <li><a class="nav__link" href="#how">How it works</a></li>
+          <li><a class="nav__link" href="#pricing">Pricing</a></li>
+          <li><a class="nav__link" href="#reviews">Reviews</a></li>
+          <li><a class="nav__link" href="#faq">FAQ</a></li>
+        </ul>
+        <a href="#contact" class="btn btn--primary nav__cta">Get started</a>
+      </nav>
+
+      <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="nav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ===== Hero ===== -->
+    <section class="hero">
+      <div class="container hero__inner">
+        <div class="hero__content reveal">
+          <span class="badge">New · AI task suggestions</span>
+          <h1 class="hero__title">Project management that <span class="gradient-text">actually flows</span></h1>
+          <p class="hero__text">Plan sprints, track tasks and ship faster. Flowbit keeps your whole team in one calm, focused workspace.</p>
+          <div class="hero__actions">
+            <a href="#contact" class="btn btn--primary btn--lg">Start free trial</a>
+            <a href="#how" class="btn btn--ghost btn--lg">See how it works</a>
+          </div>
+          <ul class="hero__stats">
+            <li><strong data-count="12000">0</strong><span>teams</span></li>
+            <li><strong data-count="98">0</strong><span>% satisfaction</span></li>
+            <li><strong data-count="40">0</strong><span>% faster delivery</span></li>
+          </ul>
+        </div>
+
+        <div class="hero__visual reveal" aria-hidden="true">
+          <div class="mock">
+            <div class="mock__bar"><i></i><i></i><i></i></div>
+            <div class="mock__board">
+              <div class="mock__col">
+                <h4>To do</h4>
+                <div class="mock__card"><b class="tag tag--violet">Design</b>Landing page hero</div>
+                <div class="mock__card"><b class="tag tag--amber">Research</b>User interviews</div>
+              </div>
+              <div class="mock__col">
+                <h4>In progress</h4>
+                <div class="mock__card"><b class="tag tag--blue">Dev</b>Auth flow</div>
+                <div class="mock__card mock__card--active"><b class="tag tag--green">QA</b>Checkout tests</div>
+              </div>
+              <div class="mock__col">
+                <h4>Done</h4>
+                <div class="mock__card"><b class="tag tag--blue">Dev</b>API v2</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Logos ===== -->
+    <section class="logos" aria-label="Trusted by">
+      <div class="container">
+        <p class="logos__title">Trusted by fast-moving teams</p>
+        <ul class="logos__list">
+          <li>Northwind</li><li>Lumen</li><li>Acme Co</li><li>Orbitly</li><li>Pinecone</li><li>Vertex</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===== Features ===== -->
+    <section class="section" id="features">
+      <div class="container">
+        <header class="section__head reveal">
+          <span class="eyebrow">Features</span>
+          <h2 class="section__title">Everything your team needs</h2>
+          <p class="section__text">Replace five tools with one. Flowbit brings tasks, docs and chat together.</p>
+        </header>
+
+        <div class="features">
+          <article class="feature reveal">
+            <div class="feature__icon">📋</div>
+            <h3>Kanban &amp; lists</h3>
+            <p>Switch between boards, lists and timelines in one click. Drag and drop anything.</p>
+          </article>
+          <article class="feature reveal">
+            <div class="feature__icon">⚡</div>
+            <h3>Automations</h3>
+            <p>Move cards, assign people and send reminders automatically with simple rules.</p>
+          </article>
+          <article class="feature reveal">
+            <div class="feature__icon">📊</div>
+            <h3>Live reports</h3>
+            <p>See velocity, workload and blockers at a glance with real-time dashboards.</p>
+          </article>
+          <article class="feature reveal">
+            <div class="feature__icon">🔗</div>
+            <h3>Integrations</h3>
+            <p>Connect GitHub, Slack, Figma and 50+ other tools you already use.</p>
+          </article>
+          <article class="feature reveal">
+            <div class="feature__icon">🔒</div>
+            <h3>Secure by default</h3>
+            <p>SSO, two-factor auth and granular permissions for every project.</p>
+          </article>
+          <article class="feature reveal">
+            <div class="feature__icon">📱</div>
+            <h3>Mobile apps</h3>
+            <p>Stay in sync on iOS and Android, with offline mode built in.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== How it works ===== -->
+    <section class="section section--alt" id="how">
+      <div class="container">
+        <header class="section__head reveal">
+          <span class="eyebrow">How it works</span>
+          <h2 class="section__title">Up and running in 3 steps</h2>
+        </header>
+        <ol class="steps">
+          <li class="step reveal">
+            <span class="step__num">1</span>
+            <h3>Create a workspace</h3>
+            <p>Sign up with email or Google and invite your team in seconds.</p>
+          </li>
+          <li class="step reveal">
+            <span class="step__num">2</span>
+            <h3>Import your tasks</h3>
+            <p>Bring projects from Trello, Jira or a CSV file — no copy-pasting.</p>
+          </li>
+          <li class="step reveal">
+            <span class="step__num">3</span>
+            <h3>Ship faster</h3>
+            <p>Track progress, automate busywork and celebrate every release.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ===== Pricing ===== -->
+    <section class="section" id="pricing">
+      <div class="container">
+        <header class="section__head reveal">
+          <span class="eyebrow">Pricing</span>
+          <h2 class="section__title">Simple, transparent pricing</h2>
+          <div class="billing" role="group" aria-label="Billing period">
+            <span class="billing__label is-active" data-billing-label="monthly">Monthly</span>
+            <button class="switch" id="billingSwitch" role="switch" aria-checked="false" aria-label="Yearly billing">
+              <span class="switch__thumb"></span>
+            </button>
+            <span class="billing__label" data-billing-label="yearly">Yearly <em class="save">−20%</em></span>
+          </div>
+        </header>
+
+        <div class="pricing">
+          <article class="plan reveal">
+            <h3 class="plan__name">Starter</h3>
+            <p class="plan__desc">For freelancers and small side projects.</p>
+            <p class="plan__price"><span class="price" data-monthly="0" data-yearly="0">$0</span>/mo</p>
+            <ul class="plan__list">
+              <li>Up to 3 projects</li><li>5 team members</li><li>Basic reports</li>
+            </ul>
+            <a href="#contact" class="btn btn--ghost btn--block">Start for free</a>
+          </article>
+
+          <article class="plan plan--featured reveal">
+            <span class="plan__badge">Most popular</span>
+            <h3 class="plan__name">Pro</h3>
+            <p class="plan__desc">For growing teams that need more power.</p>
+            <p class="plan__price"><span class="price" data-monthly="12" data-yearly="9.6">$12</span>/mo</p>
+            <ul class="plan__list">
+              <li>Unlimited projects</li><li>25 team members</li><li>Automations</li><li>Advanced reports</li>
+            </ul>
+            <a href="#contact" class="btn btn--primary btn--block">Start free trial</a>
+          </article>
+
+          <article class="plan reveal">
+            <h3 class="plan__name">Business</h3>
+            <p class="plan__desc">For companies with advanced needs.</p>
+            <p class="plan__price"><span class="price" data-monthly="29" data-yearly="23.2">$29</span>/mo</p>
+            <ul class="plan__list">
+              <li>Everything in Pro</li><li>Unlimited members</li><li>SSO &amp; audit log</li><li>Priority support</li>
+            </ul>
+            <a href="#contact" class="btn btn--ghost btn--block">Contact sales</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Testimonials slider ===== -->
+    <section class="section section--alt" id="reviews">
+      <div class="container">
+        <header class="section__head reveal">
+          <span class="eyebrow">Reviews</span>
+          <h2 class="section__title">Teams love Flowbit</h2>
+          <p class="section__text">Sample testimonials for this demo project.</p>
+        </header>
+
+        <div class="slider reveal" id="slider">
+          <div class="slider__track">
+            <blockquote class="slide">
+              <p>“We cut our weekly status meeting from an hour to ten minutes. Everyone just checks the board.”</p>
+              <footer><span class="avatar">AM</span><div><strong>Anna M.</strong><small>Product lead, Lumen</small></div></footer>
+            </blockquote>
+            <blockquote class="slide">
+              <p>“Automations alone save our team around five hours a week. Setup took one afternoon.”</p>
+              <footer><span class="avatar">DK</span><div><strong>David K.</strong><small>CTO, Orbitly</small></div></footer>
+            </blockquote>
+            <blockquote class="slide">
+              <p>“Finally a tool that designers and developers both actually enjoy using.”</p>
+              <footer><span class="avatar">SR</span><div><strong>Sofia R.</strong><small>Design manager, Vertex</small></div></footer>
+            </blockquote>
+          </div>
+          <div class="slider__controls">
+            <button class="slider__btn" data-dir="-1" aria-label="Previous review">←</button>
+            <div class="slider__dots" role="tablist"></div>
+            <button class="slider__btn" data-dir="1" aria-label="Next review">→</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== FAQ ===== -->
+    <section class="section" id="faq">
+      <div class="container container--narrow">
+        <header class="section__head reveal">
+          <span class="eyebrow">FAQ</span>
+          <h2 class="section__title">Frequently asked questions</h2>
+        </header>
+        <div class="faq">
+          <details class="faq__item reveal" open>
+            <summary>Is there a free plan?</summary>
+            <p>Yes. The Starter plan is free forever for up to 3 projects and 5 members.</p>
+          </details>
+          <details class="faq__item reveal">
+            <summary>Can I cancel anytime?</summary>
+            <p>Of course. There are no contracts — cancel with one click from your settings.</p>
+          </details>
+          <details class="faq__item reveal">
+            <summary>Do you offer discounts for students?</summary>
+            <p>Students and non-profits get the Pro plan at 50% off. Just contact us.</p>
+          </details>
+          <details class="faq__item reveal">
+            <summary>Where is my data stored?</summary>
+            <p>All data is encrypted and stored in EU data centres with daily backups.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Contact / CTA ===== -->
+    <section class="section cta" id="contact">
+      <div class="container cta__inner">
+        <div class="cta__text reveal">
+          <h2>Ready to get your team flowing?</h2>
+          <p>Start a 14-day free trial. No credit card required.</p>
+        </div>
+        <form class="form reveal" id="signupForm" novalidate>
+          <div class="form__field">
+            <label for="name">Name</label>
+            <input id="name" name="name" type="text" placeholder="Your name" autocomplete="name" />
+            <small class="form__error" aria-live="polite"></small>
+          </div>
+          <div class="form__field">
+            <label for="email">Work email</label>
+            <input id="email" name="email" type="email" placeholder="you@company.com" autocomplete="email" />
+            <small class="form__error" aria-live="polite"></small>
+          </div>
+          <div class="form__field">
+            <label for="team">Team size</label>
+            <select id="team" name="team">
+              <option value="">Choose…</option>
+              <option>1–5</option><option>6–25</option><option>26–100</option><option>100+</option>
+            </select>
+            <small class="form__error" aria-live="polite"></small>
+          </div>
+          <button type="submit" class="btn btn--primary btn--block">Create my workspace</button>
+          <p class="form__success" id="formSuccess" hidden>🎉 Thanks! Check your inbox to confirm your email.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== Footer ===== -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <a href="#" class="logo"><img src="img/favicon.svg" alt="" width="28" height="28" /><span>Flowbit</span></a>
+      <p>© <span id="year"></span> Flowbit. Demo project — not a real product.</p>
+      <a href="#header" class="footer__top">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <button class="to-top" id="toTop" aria-label="Scroll to top">↑</button>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
